@@ -451,6 +451,15 @@
    "shop": "Bigjigs Toys",
    "url": "https://www.bigjigstoys.co.uk/products/needoh-tuff-nugget-sytfnd"
   },
+  "Bigjigs Toys|16046520959349": {
+   "first_seen": "2026-12-05T02:25:25+00:00",
+   "in_stock": false,
+   "last_change": "2026-12-05T02:25:25+00:00",
+   "name": "NeeDoh Cloud Pleaser Squishy Fidget Stress Ball Sensory Toy",
+   "price": "£5.99",
+   "shop": "Bigjigs Toys",
+   "url": "https://www.bigjigstoys.co.uk/products/needoh-cloud-pleaser-syppnd"
+  },
   "Bigjigs Toys|6996426948642": {
    "first_seen": "2026-09-25T08:56:30+00:00",
    "in_stock": false,
@@ -2329,54 +2338,54 @@
    "consecutive_failures": 0,
    "failure_alerted": false,
    "initialized": true,
-   "last_success": "2026-12-04T22:41:06+00:00"
+   "last_success": "2026-12-05T02:25:25+00:00"
   },
   "Funky Fidgets": {
    "consecutive_failures": 0,
    "failure_alerted": false,
    "initialized": true,
-   "last_success": "2026-12-04T22:41:06+00:00"
+   "last_success": "2026-12-05T02:25:25+00:00"
   },
   "Jukupop": {
    "consecutive_failures": 0,
    "failure_alerted": false,
    "initialized": true,
-   "last_success": "2026-12-04T22:41:06+00:00"
+   "last_success": "2026-12-05T02:25:25+00:00"
   },
   "Menkind": {
-   "consecutive_failures": 15276,
+   "consecutive_failures": 15389,
    "last_error": "no products found (site may be blocking automated checks) - https://www.menkind.co.uk/toys/fidget-toys/needoh: HTTP 403; https://www.menkind.co.uk/search?q=needoh: HTTP 403"
   },
   "Mulberry Bush": {
-   "consecutive_failures": 15276,
+   "consecutive_failures": 15389,
    "last_error": "no products found (site may be blocking automated checks) - https://www.mulberrybush.co.uk/needoh: HTTP 403"
   },
   "My Small World": {
    "consecutive_failures": 0,
    "failure_alerted": false,
    "initialized": true,
-   "last_success": "2026-12-04T22:41:06+00:00"
+   "last_success": "2026-12-05T02:25:25+00:00"
   },
   "Plush Paradise": {
    "consecutive_failures": 0,
    "failure_alerted": false,
    "initialized": true,
-   "last_success": "2026-12-04T22:41:06+00:00"
+   "last_success": "2026-12-05T02:25:25+00:00"
   },
   "So Realistic": {
    "consecutive_failures": 0,
    "failure_alerted": false,
    "initialized": true,
-   "last_success": "2026-12-04T22:41:06+00:00"
+   "last_success": "2026-12-05T02:25:25+00:00"
   },
   "The Dyslexia Shop": {
    "consecutive_failures": 0,
    "failure_alerted": false,
    "initialized": true,
-   "last_success": "2026-12-04T22:41:06+00:00"
+   "last_success": "2026-12-05T02:25:25+00:00"
   },
   "Urban Outfitters": {
-   "consecutive_failures": 15276,
+   "consecutive_failures": 15389,
    "last_error": "no products found (site may be blocking automated checks) - https://www.urbanoutfitters.com/en-gb/search?q=needoh: HTTP 403"
   }
  }
